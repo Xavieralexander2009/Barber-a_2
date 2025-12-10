@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contactoBarbería</title>
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+    <header>
+        <div class="caja">
+            <h1><img src="img/logo.png"alt="logo de Barberia"></h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="productos.html">PRODUCTOS</a></li>
+                    <li><a href="contacto.html">CONTACTO</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="main_form">
+        <form action=" ">
+            <label for="">Nombre y Apellido</label>
+            <input class="padron"type="text">
+            <label for="">Correo Electrónico</label>
+            <input class="padron"type="text">
+            <label for="">Teléfono</label>
+            <input class="padron"type="text">
+            <label for="">Mensaje</label>
+            <textarea name="" id=""></textarea>
+
+            <fieldset>
+                <legend>¿En qué horario prefieres ser atendido?</legend>
+                <select name="" id="">
+                    <option value="">Mañana</option>
+                    <option value="">Tarde</option>
+                    <option value="">Noche</option>
+                </select>
+            </fieldset>
+            <fieldset>
+                <legend>¿Cómo te gustaría que te contactemos?</legend>
+                <label for="radio_email"><input class="padron"type="text" value="Email" id="radio_email" name="contacto" required placeholder="Email@dominio.com">Email</label>
+                <label for="radio_telefono"><input class="padron"type="text" value="Teléfono" id="radio_telefono" name="contacto" required placeholder="(xx) xx xxxx xx xx">Teléfono</label>
+                <label for="radio_whatsaap"><input class="padron"type="text" value="Whatsaap" id="radio_whatsaap" name="contacto">Whatsaap</label>
+            </fieldset>
+
+            <label for=""><input type="checkbox" class="checkbox" checked>
+                ¿Le gustaría recibir novedades de la barbería?
+            </label>
+            <input type="submit" value="Enviar" class="enviar">
+        </form>
+
+        <table>
+            <thead>
+                <tr>
+                    <td>Día</td>
+                    <td>Horario</td>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Lunes</td>
+                    <td>08h-20h</td>
+                </tr>
+                <tr>
+                    <td>Miércoles</td>
+                    <td>08h-20h</td>
+                </tr>
+                <tr>
+                    <td>Viernes</td>
+                    <td>08h-20h</td>
+                </tr>
+            </tbody>
+        </table>
+
+    </main>
+
+
+
+
+
+
+
+    <footer>
+         
+        <div class="pieDePágina">
+            <a href="https://www.instagram.com/alex_1217_gal/" target="_blank" rel="noopener noreferrer"><img src="img/ig_png.png" alt="logo de instagram" class="ig"></a>
+            <div>
+            <a href="https://github.com/Xavieralexander2009" target="_blank" rel="noopener noreferrer"><img src="img/logo-blanco.png" alt="logo de la barbería"></a>
+            <p class="copyRight">&copy;copyRightBarbería </p>
+            </div>
+        </div>
+        
+    </footer>
+    
+</body>
+</html>
